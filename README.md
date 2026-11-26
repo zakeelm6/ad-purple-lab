@@ -48,6 +48,22 @@ attack tool.
 | **PingCastle** (lower = better) | 70 / 100 | **35 / 100** |
 | **Purple Knight** (higher = better) | 79 % (C-), 3 critical IOEs | **97 % (B+), 0 critical IOE** |
 
+<table>
+  <tr>
+    <th>Purple Knight — BEFORE hardening</th>
+    <th>Purple Knight — AFTER hardening</th>
+  </tr>
+  <tr>
+    <td><img src="audit/img/purpleknight-before-79.png" alt="Purple Knight 79% before" width="420"></td>
+    <td><img src="audit/img/purpleknight-after-97.png" alt="Purple Knight 97% after" width="420"></td>
+  </tr>
+</table>
+
+<p>
+  <img src="audit/img/pingcastle-before-gauge.png" alt="PingCastle risk gauge before" width="420"><br>
+  <sub>PingCastle risk gauge before hardening (lower is better) — full before/after detail in <a href="audit/">audit/</a>.</sub>
+</p>
+
 The full loop: prove the attack, *then* prove the defense works.
 
 > ⚠️ **Legal notice.** This repository targets a **strictly personal, isolated** lab, built from
