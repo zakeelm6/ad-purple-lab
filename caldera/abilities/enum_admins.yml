@@ -1,0 +1,13 @@
+---
+- id: c0ffee02-ad02-4000-b002-enumadmins00
+  name: Enumerate Domain Admins (Native)
+  description: List members of Domain Admins, Enterprise Admins, and local Administrators
+  tactic: discovery
+  technique:
+    attack_id: T1069.002
+    name: "Permission Groups Discovery: Domain Groups"
+  platforms:
+    windows:
+      psh:
+        command: |
+          Write-Host "=== Domain Admins ===" ; net group "Domain Admins" /domain ; Write-Host "`n=== Enterprise Admins ===" ; net group "Enterprise Admins" /domain ; Write-Host "`n=== Local Administrators ===" ; net localgroup Administrators

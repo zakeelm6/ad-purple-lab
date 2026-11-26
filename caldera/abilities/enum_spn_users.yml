@@ -1,0 +1,13 @@
+---
+- id: c0ffee03-ad03-4000-b003-kerberoast00
+  name: Find Kerberoastable Accounts (Native)
+  description: Find user accounts with SPNs set - targets for Kerberoasting attack
+  tactic: credential-access
+  technique:
+    attack_id: T1558.003
+    name: "Steal or Forge Kerberos Tickets: Kerberoasting"
+  platforms:
+    windows:
+      psh:
+        command: |
+          Get-ADUser -Filter {ServicePrincipalName -ne "$null"} -Properties ServicePrincipalName,MemberOf | Select-Object SamAccountName,ServicePrincipalName,@{N='Groups';E={($_.MemberOf | ForEach-Object {($_ -split ',')[0] -replace 'CN='}) -join '; '}} | Format-List

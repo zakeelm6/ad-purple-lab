@@ -1,0 +1,13 @@
+---
+- id: c0ffee01-ad01-4000-b001-enumcomputers
+  name: Enumerate Domain Computers (Native)
+  description: List all computers in the domain using native Get-ADComputer cmdlet
+  tactic: discovery
+  technique:
+    attack_id: T1018
+    name: Remote System Discovery
+  platforms:
+    windows:
+      psh:
+        command: |
+          Get-ADComputer -Filter * -Properties Name,OperatingSystem,IPv4Address | Select-Object Name,OperatingSystem,IPv4Address | Format-Table -AutoSize

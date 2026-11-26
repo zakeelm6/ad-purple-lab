@@ -1,0 +1,13 @@
+---
+- id: c0ffee04-ad04-4000-b004-enumacls000
+  name: Check ACL Rights on Current User
+  description: Check what ACL permissions the current foothold user has on other domain objects
+  tactic: discovery
+  technique:
+    attack_id: T1069.002
+    name: "Permission Groups Discovery: Domain Groups"
+  platforms:
+    windows:
+      psh:
+        command: |
+          $user = [System.Security.Principal.WindowsIdentity]::GetCurrent().Name ; Write-Host "Current user: $user" ; Write-Host "`n=== Group Memberships ===" ; whoami /groups /fo table ; Write-Host "`n=== User Details ===" ; Get-ADUser -Identity $env:USERNAME -Properties MemberOf,Description | Select-Object SamAccountName,Description,@{N='Groups';E={($_.MemberOf | ForEach-Object {($_ -split ',')[0] -replace 'CN='}) -join '; '}}

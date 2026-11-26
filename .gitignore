@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# ADKill runtime session (may contain lab creds)
+.adkill/
+session.json
+
+# LaTeX build artifacts
+*.aux
+*.log
+*.out
+*.toc
+*.synctex.gz
+*.fls
+*.fdb_latexmk
+
+# Attack output files (may contain hashes/creds) - do not commit
+*.ntds
+asrep.txt
+kerberoast.txt
+*hash*.txt
+*.ccache
+*.kirbi
+
+# OS
+.DS_Store
+Thumbs.db
