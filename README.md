@@ -1,8 +1,38 @@
 # AD Purple Lab — learning Active Directory attack **and** defense
 
-<!-- Build badge: after creating the repo, replace <OWNER> and uncomment the line below.
-[![build-report](https://github.com/<OWNER>/vulnerable-adg/actions/workflows/build-report.yml/badge.svg)](https://github.com/<OWNER>/vulnerable-adg/actions/workflows/build-report.yml)
--->
+<p align="center">
+  <a href="https://github.com/zakeelm6/ad-purple-lab/actions/workflows/build-report.yml"><img src="https://github.com/zakeelm6/ad-purple-lab/actions/workflows/build-report.yml/badge.svg" alt="build"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-green.svg" alt="license"></a>
+  <img src="https://img.shields.io/badge/PRs-welcome-brightgreen.svg" alt="PRs welcome">
+  <img src="https://img.shields.io/badge/status-active-success.svg" alt="status">
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Purple%20Team-6e40c9?style=for-the-badge" alt="purple team">
+  <img src="https://img.shields.io/badge/Active%20Directory-0078D6?style=for-the-badge&logo=windows&logoColor=white" alt="active directory">
+  <img src="https://img.shields.io/badge/MITRE%20ATT%26CK-C8102E?style=for-the-badge" alt="mitre att&ck">
+  <img src="https://img.shields.io/badge/NIST%20CSF%202.0-005288?style=for-the-badge" alt="nist csf">
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/MITRE%20Caldera-FF2D2D?style=flat-square" alt="caldera">
+  <img src="https://img.shields.io/badge/BloodHound-1A1A1A?style=flat-square" alt="bloodhound">
+  <img src="https://img.shields.io/badge/PingCastle-2C3E50?style=flat-square" alt="pingcastle">
+  <img src="https://img.shields.io/badge/Purple%20Knight-6e40c9?style=flat-square" alt="purple knight">
+  <img src="https://img.shields.io/badge/Impacket-2b6cb0?style=flat-square" alt="impacket">
+  <img src="https://img.shields.io/badge/NetExec-111?style=flat-square" alt="netexec">
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-3670A0?style=flat-square&logo=python&logoColor=white" alt="python">
+  <img src="https://img.shields.io/badge/PowerShell-5391FE?style=flat-square&logo=powershell&logoColor=white" alt="powershell">
+  <img src="https://img.shields.io/badge/Kali%20Linux-557C94?style=flat-square&logo=kalilinux&logoColor=white" alt="kali">
+  <img src="https://img.shields.io/badge/KVM-libvirt-E95420?style=flat-square" alt="kvm">
+  <img src="https://img.shields.io/badge/LaTeX-008080?style=flat-square&logo=latex&logoColor=white" alt="latex">
+  <img src="https://img.shields.io/badge/ANSSI%20%2F%20CIS-hardening-1f6feb?style=flat-square" alt="anssi cis">
+</p>
+
+<p align="center"><b>PingCastle 70 → 35/100 · Purple Knight 79% → 97% · 3 → 0 critical IOEs</b></p>
 
 ![Lab topology](docs/topology.svg)
 
